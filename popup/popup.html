@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Back to 2000</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="popup">
+    <header class="header">
+      <div class="logo">★</div>
+      <div>
+        <h1>Back to 2000</h1>
+        <p class="tagline">Best viewed in Netscape 4.0</p>
+      </div>
+    </header>
+
+    <div class="status-box">
+      <label class="toggle-row">
+        <span class="toggle-label">Enable Y2K Mode</span>
+        <input type="checkbox" id="toggle" />
+        <span class="toggle-switch" aria-hidden="true"></span>
+      </label>
+      <p id="status-text" class="status-text">Loading...</p>
+    </div>
+
+    <fieldset class="options-box" id="options-box" disabled>
+      <legend>⚙ Extra Cheese</legend>
+
+      <label class="option-row">
+        <input type="checkbox" id="opt-music" />
+        <span>🔊 MIDI Chiptune</span>
+      </label>
+      <label class="option-row">
+        <input type="checkbox" id="opt-construction" checked />
+        <span>🚧 Under Construction</span>
+      </label>
+      <label class="option-row">
+        <input type="checkbox" id="opt-counter" checked />
+        <span>🔢 Hit Counter</span>
+      </label>
+      <label class="option-row">
+        <input type="checkbox" id="opt-guestbook" checked />
+        <span>📖 Guestbook</span>
+      </label>
+      <label class="option-row">
+        <input type="checkbox" id="opt-webring" checked />
+        <span>⬡ Web Ring</span>
+      </label>
+      <label class="option-row">
+        <input type="checkbox" id="opt-badges" checked />
+        <span>NEW! Link Badges</span>
+      </label>
+      <label class="option-row">
+        <input type="checkbox" id="opt-popup" checked />
+        <span>🎉 Popup Ad</span>
+      </label>
+      <label class="option-row">
+        <input type="checkbox" id="opt-sparkle" checked />
+        <span>✦ Sparkle Trail</span>
+      </label>
+    </fieldset>
+
+    <div class="counter-display">
+      <span>Global hits:</span>
+      <span id="visitor-count" class="visitor">000,042</span>
+    </div>
+
+    <footer class="footer">
+      <span class="blink">UNDER CONSTRUCTION</span>
+      <button type="button" id="reset-ad" class="reset-btn">Reset popup ad</button>
+    </footer>
+
+    <p class="credit">Developed by Chathura Weerathunga</p>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

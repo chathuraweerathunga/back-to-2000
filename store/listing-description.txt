@@ -1,0 +1,33 @@
+Relive the golden age of the internet. Back to 2000 transforms any modern website into an authentic early-2000s experience — the way the web was MEANT to be seen (according to GeoCities, anyway).
+
+★ FEATURES ★
+
+• Comic Sans & Impact fonts everywhere
+• Scrolling marquee banners and blinking text
+• CRT scanlines with animated starfield background
+• Windows 98-style buttons, inputs, and scrollbars
+• Under Construction sign with animated worker
+• GeoCities-style hit counter (odometer display)
+• Signable guestbook widget
+• Web Ring navigation bar
+• Fake "You won a FREE iPod!" popup ad
+• Dial-up connection sequence ("Connected at 56.6 Kbps!")
+• NEW! badges on links
+• Sparkle mouse trail
+• Optional MIDI chiptune soundtrack
+
+★ HOW IT WORKS ★
+
+1. Click the extension icon
+2. Toggle "Enable Y2K Mode"
+3. Watch the current page reload into beautiful chaos
+
+Every feature can be toggled individually in the popup. Turn off the music, keep the marquees — your call.
+
+★ PRIVACY ★
+
+No data collection. No tracking. No servers. Settings and hit counter are stored locally on your device only.
+
+Developed by Chathura Weerathunga.
+
+Best viewed in Netscape Navigator 4.0 at 800×600. (Just kidding. Mostly.)

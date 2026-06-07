@@ -1,0 +1,376 @@
+/* Back to 2000 — only active when extension is enabled */
+:root.back-to-2000-active {
+  --b2k-bg: #c0c0c0;
+  --b2k-page: #ffffcc;
+  --b2k-link: #0000ee;
+  --b2k-visited: #551a8b;
+  --b2k-border: #808080;
+  --b2k-highlight: #000080;
+  --b2k-accent: #ff00ff;
+  --b2k-neon: #00ff00;
+  --b2k-gold: #ffd700;
+}
+
+/* CRT scanlines overlay */
+:root.back-to-2000-active::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 2147483646;
+  pointer-events: none;
+  background: repeating-linear-gradient(
+    0deg,
+    rgba(0, 0, 0, 0.08) 0px,
+    rgba(0, 0, 0, 0.08) 1px,
+    transparent 1px,
+    transparent 3px
+  );
+  mix-blend-mode: multiply;
+}
+
+/* Starfield tiled background */
+:root.back-to-2000-active {
+  background-color: #000033 !important;
+  background-image:
+    radial-gradient(1px 1px at 20px 30px, #fff, transparent),
+    radial-gradient(1px 1px at 80px 120px, #aaf, transparent),
+    radial-gradient(1.5px 1.5px at 150px 60px, #fff, transparent),
+    radial-gradient(1px 1px at 220px 180px, #ddf, transparent),
+    radial-gradient(1px 1px at 300px 40px, #fff, transparent),
+    radial-gradient(1.5px 1.5px at 380px 140px, #88f, transparent),
+    radial-gradient(1px 1px at 460px 90px, #fff, transparent),
+    radial-gradient(1px 1px at 540px 200px, #ccf, transparent) !important;
+  background-size: 600px 250px !important;
+  animation: b2k-star-drift 120s linear infinite !important;
+}
+
+@keyframes b2k-star-drift {
+  from { background-position: 0 0; }
+  to { background-position: 600px 250px; }
+}
+
+:root.back-to-2000-active body {
+  font-family: "Comic Sans MS", "Chalkboard SE", "Comic Sans", cursive !important;
+  font-size: 14px !important;
+  line-height: 1.4 !important;
+  color: #000 !important;
+  background: var(--b2k-page) !important;
+  background-image:
+    linear-gradient(135deg, #ffffcc 0%, #ffeeaa 50%, #ffffcc 100%) !important;
+  border: 4px outset var(--b2k-border) !important;
+  margin: 28px 12px 52px !important;
+  padding: 16px !important;
+  box-shadow:
+    inset 2px 2px 0 #fff,
+    inset -2px -2px 0 #404040,
+    0 0 20px rgba(255, 0, 255, 0.3) !important;
+  image-rendering: pixelated;
+  cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='24' viewBox='0 0 16 24'%3E%3Cpath fill='%23fff' stroke='%23000' stroke-width='1' d='M1 1 L1 20 L5 16 L8 23 L10 22 L7 15 L13 15 Z'/%3E%3C/svg%3E") 0 0, auto !important;
+}
+
+/* Top banner */
+#back-to-2000-banner {
+  position: fixed !important;
+  top: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  z-index: 2147483647 !important;
+  background: linear-gradient(180deg, #000080, #0000aa) !important;
+  border-bottom: 3px ridge #ffd700 !important;
+  padding: 4px 8px !important;
+  font-family: "Times New Roman", Times, serif !important;
+  font-size: 13px !important;
+  color: #00ff00 !important;
+  text-shadow: 0 0 4px #00ff00 !important;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.6) !important;
+}
+
+#back-to-2000-banner .b2k-banner-inner {
+  display: flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+}
+
+#back-to-2000-banner marquee {
+  flex: 1 !important;
+  font-weight: bold !important;
+  letter-spacing: 1px !important;
+}
+
+#back-to-2000-banner .b2k-banner-star {
+  color: #ffd700 !important;
+  animation: b2k-blink 1s step-end infinite !important;
+  font-size: 16px !important;
+}
+
+#back-to-2000-banner .b2k-counter {
+  color: #ff0000 !important;
+  font-family: "Courier New", Courier, monospace !important;
+}
+
+#back-to-2000-banner .b2k-blink-text {
+  animation: b2k-blink 1s step-end infinite !important;
+}
+
+@keyframes b2k-blink {
+  50% { opacity: 0; }
+}
+
+/* Typography */
+:root.back-to-2000-active h1,
+:root.back-to-2000-active h2,
+:root.back-to-2000-active h3,
+:root.back-to-2000-active h4,
+:root.back-to-2000-active h5,
+:root.back-to-2000-active h6 {
+  font-family: "Impact", "Arial Black", "Haettenschweiler", sans-serif !important;
+  color: #ff0000 !important;
+  text-shadow:
+    2px 2px 0 #ffff00,
+    -1px -1px 0 #0000ff !important;
+  text-transform: uppercase !important;
+  letter-spacing: 2px !important;
+  border-bottom: 3px double #ff00ff !important;
+  padding-bottom: 4px !important;
+}
+
+:root.back-to-2000-active .b2k-title-marquee {
+  background: #000 !important;
+  border: 2px inset #808080 !important;
+  padding: 4px 8px !important;
+  margin: 8px 0 !important;
+}
+
+:root.back-to-2000-active .b2k-title-marquee marquee {
+  font-family: "Impact", "Arial Black", sans-serif !important;
+  color: #00ff00 !important;
+  font-size: 1.4em !important;
+  text-shadow: 0 0 6px #00ff00 !important;
+}
+
+:root.back-to-2000-active p,
+:root.back-to-2000-active li,
+:root.back-to-2000-active span,
+:root.back-to-2000-active label,
+:root.back-to-2000-active td,
+:root.back-to-2000-active th {
+  font-family: "Comic Sans MS", "Comic Sans", cursive !important;
+}
+
+:root.back-to-2000-active code,
+:root.back-to-2000-active pre,
+:root.back-to-2000-active kbd {
+  font-family: "Courier New", Courier, monospace !important;
+  background: #000 !important;
+  color: #00ff00 !important;
+  border: 1px inset #808080 !important;
+  padding: 2px 4px !important;
+}
+
+/* Links — classic blue & purple */
+:root.back-to-2000-active a,
+:root.back-to-2000-active a:visited {
+  color: var(--b2k-link) !important;
+  text-decoration: underline !important;
+  font-weight: bold !important;
+}
+
+:root.back-to-2000-active a:visited {
+  color: var(--b2k-visited) !important;
+}
+
+:root.back-to-2000-active a:hover {
+  color: #ff0000 !important;
+  background: #ffff00 !important;
+  text-decoration: blink !important;
+  animation: b2k-blink 0.8s step-end infinite !important;
+}
+
+/* 3D beveled buttons */
+:root.back-to-2000-active button,
+:root.back-to-2000-active input[type="button"],
+:root.back-to-2000-active input[type="submit"],
+:root.back-to-2000-active input[type="reset"],
+:root.back-to-2000-active [role="button"] {
+  font-family: "Tahoma", "MS Sans Serif", sans-serif !important;
+  font-size: 11px !important;
+  background: linear-gradient(180deg, #dfdfdf, #c0c0c0) !important;
+  color: #000 !important;
+  border: 2px outset #fff !important;
+  border-radius: 0 !important;
+  padding: 4px 12px !important;
+  box-shadow: none !important;
+  text-transform: none !important;
+  cursor: pointer !important;
+}
+
+:root.back-to-2000-active button:active,
+:root.back-to-2000-active input[type="button"]:active,
+:root.back-to-2000-active input[type="submit"]:active {
+  border-style: inset !important;
+  background: #a0a0a0 !important;
+}
+
+/* Form inputs — Windows 98 style */
+:root.back-to-2000-active input:not([type="button"]):not([type="submit"]):not([type="reset"]):not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="color"]),
+:root.back-to-2000-active textarea,
+:root.back-to-2000-active select {
+  font-family: "Tahoma", sans-serif !important;
+  font-size: 12px !important;
+  background: #fff !important;
+  color: #000 !important;
+  border: 2px inset #808080 !important;
+  border-radius: 0 !important;
+  padding: 3px 6px !important;
+  box-shadow: none !important;
+}
+
+/* Images — chunky borders & low-fi feel */
+:root.back-to-2000-active img,
+:root.back-to-2000-active video,
+:root.back-to-2000-active picture,
+:root.back-to-2000-active svg:not(:root) {
+  border: 4px ridge #ff00ff !important;
+  padding: 2px !important;
+  background: #fff !important;
+  filter: contrast(1.1) saturate(1.3) !important;
+}
+
+/* Cards, panels, sections */
+:root.back-to-2000-active div,
+:root.back-to-2000-active section,
+:root.back-to-2000-active article,
+:root.back-to-2000-active aside,
+:root.back-to-2000-active nav,
+:root.back-to-2000-active header,
+:root.back-to-2000-active footer,
+:root.back-to-2000-active main {
+  border-radius: 0 !important;
+}
+
+:root.back-to-2000-active [class*="card"],
+:root.back-to-2000-active [class*="Card"],
+:root.back-to-2000-active [class*="panel"],
+:root.back-to-2000-active [class*="Panel"],
+:root.back-to-2000-active [class*="modal"],
+:root.back-to-2000-active [class*="Modal"],
+:root.back-to-2000-active [class*="dialog"],
+:root.back-to-2000-active [class*="Dialog"] {
+  background: #e0e0ff !important;
+  border: 3px groove #8080ff !important;
+  box-shadow: 4px 4px 0 #404040 !important;
+}
+
+/* Tables */
+:root.back-to-2000-active table {
+  border-collapse: collapse !important;
+  border: 2px outset #808080 !important;
+  background: #fff !important;
+}
+
+:root.back-to-2000-active th {
+  background: linear-gradient(180deg, #000080, #0000cc) !important;
+  color: #fff !important;
+  font-family: "Arial", sans-serif !important;
+  font-weight: bold !important;
+  border: 1px inset #4040ff !important;
+  padding: 6px !important;
+}
+
+:root.back-to-2000-active td {
+  border: 1px inset #c0c0c0 !important;
+  padding: 4px 8px !important;
+  background: #fffff0 !important;
+}
+
+:root.back-to-2000-active tr:nth-child(even) td {
+  background: #e8e8ff !important;
+}
+
+/* Scrollbars — classic grey */
+:root.back-to-2000-active * {
+  scrollbar-width: auto !important;
+  scrollbar-color: #c0c0c0 #808080 !important;
+}
+
+:root.back-to-2000-active *::-webkit-scrollbar {
+  width: 16px !important;
+  height: 16px !important;
+}
+
+:root.back-to-2000-active *::-webkit-scrollbar-track {
+  background: #c0c0c0 !important;
+  border: 1px inset #808080 !important;
+}
+
+:root.back-to-2000-active *::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #dfdfdf, #a0a0a0) !important;
+  border: 2px outset #fff !important;
+}
+
+/* Kill modern smoothness */
+:root.back-to-2000-active *:not(.b2k-ui):not(.b2k-ui *) {
+  border-radius: 0 !important;
+  transition: none !important;
+  animation-duration: inherit;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  box-shadow: none;
+}
+
+:root.back-to-2000-active *:not(.b2k-ui):not(.b2k-ui *):not(#back-to-2000-banner):not(#back-to-2000-banner *) {
+  font-smooth: never !important;
+  -webkit-font-smoothing: none !important;
+}
+
+/* HR — rainbow divider */
+:root.back-to-2000-active hr {
+  border: none !important;
+  height: 4px !important;
+  background: linear-gradient(90deg, red, orange, yellow, green, blue, indigo, violet) !important;
+  margin: 16px 0 !important;
+}
+
+/* Selection */
+:root.back-to-2000-active ::selection {
+  background: #000080 !important;
+  color: #fff !important;
+}
+
+/* Blockquotes — guestbook style */
+:root.back-to-2000-active blockquote {
+  background: #ffffcc !important;
+  border-left: 6px solid #ff0000 !important;
+  padding: 8px 12px !important;
+  font-style: italic !important;
+  color: #000080 !important;
+}
+
+/* Lists */
+:root.back-to-2000-active ul {
+  list-style-type: square !important;
+}
+
+:root.back-to-2000-active ol {
+  list-style-type: decimal !important;
+}
+
+/* Checkbox / radio — chunky */
+:root.back-to-2000-active input[type="checkbox"],
+:root.back-to-2000-active input[type="radio"] {
+  appearance: none !important;
+  width: 14px !important;
+  height: 14px !important;
+  border: 2px inset #808080 !important;
+  background: #fff !important;
+  vertical-align: middle !important;
+}
+
+:root.back-to-2000-active input[type="radio"] {
+  border-radius: 50% !important;
+}
+
+:root.back-to-2000-active input[type="checkbox"]:checked,
+:root.back-to-2000-active input[type="radio"]:checked {
+  background: #000080 !important;
+}

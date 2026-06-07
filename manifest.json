@@ -1,0 +1,34 @@
+{
+  "manifest_version": 3,
+  "name": "Back to 2000",
+  "version": "1.1.0",
+  "description": "Transform any website into a glorious Y2K / early-2000s web experience.",
+  "minimum_chrome_version": "109",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    },
+    "default_title": "Back to 2000"
+  },
+  "permissions": ["storage", "activeTab"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "css": ["styles/vintage.css", "styles/overlays.css"],
+      "js": ["content/chiptune.js", "content/content.js"],
+      "run_at": "document_start",
+      "all_frames": false
+    }
+  ]
+}
