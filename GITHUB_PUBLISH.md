@@ -29,11 +29,9 @@ git add .
 git commit -m "Initial release: Back to 2000 Chrome extension v1.1.0"
 
 git branch -M main
-git remote add origin https://github.com/<username>/back-to-2000.git
+git remote add origin https://github.com/chathuraweerathunga/back-to-2000.git
 git push -u origin main
 ```
-
-Replace `<username>` with your GitHub username.
 
 ## 3. Create a GitHub Release (recommended)
 
@@ -63,7 +61,7 @@ If you plan to publish on the Chrome or Edge store later:
 1. Repo → **Settings** → **Pages**
 2. Source: **Deploy from a branch**
 3. Branch: `main` → folder `/store` or copy `privacy-policy.html` to `docs/`
-4. Privacy policy URL: `https://<username>.github.io/back-to-2000/privacy-policy.html`
+4. Privacy policy URL: `https://chathuraweerathunga.github.io/back-to-2000/store/privacy-policy.html`
 
 ## 5. Make the repo look professional
 

@@ -55,7 +55,7 @@ Every feature can be toggled individually from the extension popup.
 1. **Clone the repository**
 
    ```bash
-   git clone https://github.com/<username>/back-to-2000.git
+   git clone https://github.com/chathuraweerathunga/back-to-2000.git
    cd back-to-2000
    ```
 
