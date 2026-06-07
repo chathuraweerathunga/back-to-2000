@@ -169,7 +169,7 @@ Output: `release/back-to-2000.zip`
 
 This extension does **not** collect, transmit, or sell any personal data. All settings and the hit counter are stored locally using Chrome's `storage` API.
 
-For full details, see [store/privacy-policy.html](store/privacy-policy.html).
+For full details, see the [Privacy Policy](https://chathuraweerathunga.github.io/back-to-2000/privacy-policy.html).
 
 ---
 

@@ -61,7 +61,7 @@ If you plan to publish on the Chrome or Edge store later:
 1. Repo → **Settings** → **Pages**
 2. Source: **Deploy from a branch**
 3. Branch: `main` → folder `/store` or copy `privacy-policy.html` to `docs/`
-4. Privacy policy URL: `https://chathuraweerathunga.github.io/back-to-2000/store/privacy-policy.html`
+4. Privacy policy URL: `https://chathuraweerathunga.github.io/back-to-2000/privacy-policy.html`
 
 ## 5. Make the repo look professional
 
